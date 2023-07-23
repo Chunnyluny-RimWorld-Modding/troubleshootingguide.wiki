@@ -15,7 +15,7 @@ Google doc where you can place reactions is linked here: https://docs.google.com
 This link is where the document is published, while it is still under development you can read the document because it is published
 https://docs.google.com/document/d/e/2PACX-1vQEvh7OsNuxcl7xS9qgwtjprqDExfFOBbqYiDk48qqeaZ2zXJT3a-gy4twcvFeJXzcSXxfiSC0wHb7a/pub
 
-Started 23-01-2023
-Current 23-07-2023
-Number of pages: 35-37 depends on how big your screen resolution is.
-Font: Arial 10
+- Started 23-01-2023
+- Current 23-07-2023
+- Number of pages: 35-37 depends on how big your screen resolution is.
+- Font: Arial 10
