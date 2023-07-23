@@ -7,6 +7,7 @@ Troubleshooting and gameplay enhancement: a guide to modded RimWorld
 - Part 3: Troubleshooting	
 - Part 4: Personal experience with commonly used mods	
 - Part 5: More about troubleshooting
+- Part 6: Tweaks Galore and [FSF] FrozenSnowFox tweaks: tweaks list
 - Part 7: How to make RimWorld mods	
 - Part 8: Discord servers and useful links
 
