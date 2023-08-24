@@ -15,11 +15,11 @@ Troubleshooting and gameplay enhancement: a guide to modded RimWorld
 
 Google doc where you can place reactions is linked here: 
 https://docs.google.com/document/d/1Hw0vxHBisM4mCju-XqGhaDf0O8Eu8ZGbjd7qLjTtrso/edit?usp=sharing
-I choose to not publish it; the published page messed up my formatting. I choose to share the document, which is in progress and makes it dynamic to receive active feedback.
+I choose to not publish it; the published page messed up my formatting. I prefer to share the document, I actively work on, and where you can place comments real-time rather than publish this document. It also makes it possible to give active feedback. I have tried to publish it, but the pages were not well formatted. 
 
-- Date of creation 23-01-2023
+- Date of creation, 23-01-2023
 - Font used in document: Arial 10
-- Number of pages 34; depends if you zoom in to 100% or set the document to fit your screen.
+- Number of pages 34; depends on if you zoom in to 100% or set the document to fit your screen.
 
 ---
 
