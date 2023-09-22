@@ -1,8 +1,4 @@
-# Welcome to the troubleshooting guide wiki page!
-
----
-
-## Table of content 
+# Table of content 
 Troubleshooting and gameplay enhancement: a guide to modded RimWorld 
 
 - Part 1: Intro	
